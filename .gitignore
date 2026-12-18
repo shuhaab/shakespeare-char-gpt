@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Trained weights: large binaries, rebuilt with `python gpt.py --config small`
+ckpt/
+
+# Local editor files
+.Rhistory
+.DS_Store

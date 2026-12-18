@@ -1,0 +1,69 @@
+/Users/shuhaab/Codes/Built a small GPT/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+0.82M parameters, device mps
+step 0: train loss 3.8881, val loss 3.8930
+step 300: train loss 2.1400, val loss 2.1688
+step 600: train loss 1.8363, val loss 1.9425
+step 900: train loss 1.7028, val loss 1.8485
+step 1200: train loss 1.6122, val loss 1.7807
+step 1500: train loss 1.5648, val loss 1.7353
+step 1800: train loss 1.5246, val loss 1.7030
+step 2100: train loss 1.4910, val loss 1.6922
+step 2400: train loss 1.4627, val loss 1.6582
+step 2700: train loss 1.4320, val loss 1.6394
+step 2999: train loss 1.4352, val loss 1.6341
+final: train loss 1.4352, val loss 1.6341
+params: 816705
+
+God she bear, and fullop'd with well punclok'd
+Angely to me trulies fork: as I do swear, my
+Which now the world, are ciusbent out, one
+Anting deak.
+
+First Servingman:
+How Angelo, soul-fully what how you had see
+Who buried bran you music;
+Spealicious are where efford, I am new
+Rouse roomed Leones are the fatherform,
+o'er's thousan, whose, the lie orthumour look
+Of thy power cousins, them grow stood for.
+
+FLORIZEL:
+How he would, I levele full not, buy apen,
+Let and him road, you, more, sleep, thi
+/Users/shuhaab/Codes/Built a small GPT/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+0.82M parameters, device mps
+step 0: train loss 3.8881, val loss 3.8930
+step 300: train loss 2.1396, val loss 2.1688
+step 600: train loss 1.8360, val loss 1.9425
+step 900: train loss 1.7062, val loss 1.8517
+step 1200: train loss 1.6124, val loss 1.7790
+step 1500: train loss 1.5629, val loss 1.7353
+step 1800: train loss 1.5237, val loss 1.6997
+step 2100: train loss 1.4895, val loss 1.6892
+step 2400: train loss 1.4651, val loss 1.6619
+step 2700: train loss 1.4329, val loss 1.6385
+step 2999: train loss 1.4334, val loss 1.6304
+final: train loss 1.4334, val loss 1.6304
+params: 816705
+
+God she beath antor'd morry; for poor Henry; he is now?
+
+BENVOLINGBROKE:
+To died your lord!
+Which now the world, are ciusher.
+
+QUEEN ELLURY:
+Will mise; in my lord, by soul, in a complain or what?
+
+Second Sen:
+And that but reasonven me pack'd for our sin;
+But weful, as fay, and how traitor'd enough,
+To countern parner'd
+'Citizent!, who wind seem of the whilem that is left,
+From o'erchormory, as
+own thy moon, on joyuses as thy: heart is leave nit,
+but I have full lock'd; and you, my loves!
+
+AUTOL
